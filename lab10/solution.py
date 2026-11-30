@@ -10,3 +10,12 @@ def replace_rectangle(matrix, row_start, row_stop, column_start, column_stop, va
     res= np.array(matrix).copy()
     res[row_start: row_stop, column_start: column_stop]=value
     return res.tolist()
+
+def matrix_vector_product(matrix, vector):
+    return (np.array(matrix)@np.array(vector)).tolist()
+
+def matrix_multiply(left, right):
+    return (np.array(left) @ np.array(right)).tolist()
+
+def transpose_matrix(matrix):
+    return np.array(matrix).T.tolist()
